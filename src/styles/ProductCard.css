@@ -1,0 +1,153 @@
+/* ... existing styles ... */
+
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker overlay */
+  backdrop-filter: blur(2px); /* Blur effect */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--transition);
+  z-index: 3;
+}
+
+.product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+.quick-view-btn {
+  background-color: white;
+  color: var(--secondary-color);
+  padding: 14px 28px;
+  border-radius: 4px; /* Slightly sharper corners */
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transform: translateY(10px);
+  transition: var(--transition);
+  border: none;
+}
+
+.product-card:hover .quick-view-btn {
+  transform: translateY(0);
+}
+
+.quick-view-btn:hover {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+/* ... rest of the styles ... */
+.product-card {
+  position: relative;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.product-image-wrapper {
+  background-color: #F6F6F6;
+  height: 350px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.product-image {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  transition: var(--transition);
+}
+
+.product-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+.product-content {
+  padding: 14px 0 20px;
+}
+
+.product-title {
+  font-family: "El Messiri", Sans-Serif;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: var(--secondary-color);
+}
+
+.product-category {
+  font-size: 14px;
+  color: var(--accent-color);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--secondary-color);
+}
+
+.product-old-price {
+  font-size: 14px;
+  color: var(--accent-color);
+  text-decoration: line-through;
+}
+
+.add-to-cart-btn {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid #E5E5E5;
+  border-radius: 6px;
+  padding: 10px 14px;
+  color: var(--secondary-color);
+  background-color: transparent;
+  transition: all 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .product-image-wrapper {
+    height: 280px;
+  }
+}

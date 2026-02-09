@@ -1,0 +1,146 @@
+.shop-page {
+  padding-top: 80px;
+}
+
+.shop-hero {
+  padding: 80px 0 60px;
+  background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-white) 100%);
+  text-align: center;
+}
+
+.page-title {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+.page-description {
+  font-size: 18px;
+  color: var(--text-dark);
+}
+
+.shop-content {
+  padding: 60px 0 120px;
+}
+
+/* Filters */
+.shop-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  padding: 20px 30px;
+  background-color: var(--bg-light);
+  border-radius: 12px;
+  flex-wrap: wrap;
+}
+
+.category-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  background-color: transparent;
+  border: 1px solid transparent;
+  transition: var(--transition);
+}
+
+.filter-btn:hover {
+  color: var(--primary-color);
+  background-color: rgba(11, 126, 138, 0.05);
+}
+
+.filter-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.sort-filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sort-filter label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary-color);
+  white-space: nowrap;
+}
+
+.sort-filter select {
+  padding: 10px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: white;
+  font-size: 14px;
+  color: var(--secondary-color);
+  cursor: pointer;
+  outline: none;
+  transition: var(--transition);
+  font-family: var(--font-body);
+}
+
+.sort-filter select:hover,
+.sort-filter select:focus {
+  border-color: var(--primary-color);
+}
+
+.shop-results-info {
+  margin-bottom: 30px;
+}
+
+.shop-results-info p {
+  font-size: 14px;
+  color: var(--accent-color);
+}
+
+.no-products {
+  text-align: center;
+  padding: 80px 0;
+  color: var(--text-dark);
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 42px;
+  }
+
+  .shop-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .category-filters {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  .sort-filter {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sort-filter select {
+    width: 100%;
+  }
+}

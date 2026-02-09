@@ -1,0 +1,219 @@
+.video-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none !important;
+  padding-left: 0 !important;
+  font-weight: 600;
+  text-transform: capitalize !important; /* "Watch Now" is title case */
+  color: var(--secondary-color) !important;
+}
+
+.video-btn:hover {
+  background-color: transparent !important;
+  transform: translateY(-2px);
+  box-shadow: none !important;
+}
+
+.play-icon {
+  font-size: 14px; /* Size of the triangle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px; /* Larger circle */
+  height: 44px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 50%;
+  padding-left: 3px; /* Visual adjustment for play triangle */
+  transition: var(--transition);
+}
+
+.video-btn:hover .play-icon {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+/* ... rest of hero styles ... */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-top: 100px;
+  padding-bottom: 80px;
+  background: linear-gradient(135deg, #F6F6F6 0%, #FFFFFF 100%);
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  color: var(--secondary-color);
+}
+
+.hero-title .highlight {
+  color: var(--primary-color);
+  position: relative;
+  display: inline-block;
+}
+
+.hero-title .highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background-color: rgba(11, 126, 138, 0.2);
+  z-index: -1;
+}
+
+.hero-description {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--text-dark);
+  margin-bottom: 40px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.btn {
+  padding: 16px 36px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  border: 2px solid var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(11, 126, 138, 0.3);
+}
+
+.hero-image {
+  position: relative;
+}
+
+.image-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.image-decoration {
+  position: absolute;
+  border-radius: 20px;
+  z-index: -1;
+}
+
+.decoration-1 {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(11, 126, 138, 0.1) 0%, rgba(11, 126, 138, 0.05) 100%);
+  top: -20px;
+  left: -20px;
+}
+
+.decoration-2 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, rgba(11, 126, 138, 0.8) 100%);
+  bottom: -40px;
+  right: -40px;
+  opacity: 0.15;
+}
+
+.hero-trust {
+  margin-top: 30px;
+}
+
+.trust-badge {
+  height: 50px;
+  width: auto;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.trust-badge:hover {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .hero-content {
+    gap: 60px;
+  }
+  .hero-title {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 80px;
+    padding-bottom: 60px;
+  }
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .btn {
+    width: 100%;
+  }
+  .video-btn {
+    width: auto;
+    margin-top: 10px;
+  }
+}
